@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wello — Limited Launch</title>
+  <meta name="description" content="The first truly invisible wellness tracker. Screenless, seamless, clinical-grade. Limited to 50 numbered editions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital,wght@0,400;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ======================== 1. NAV & HERO BENTO ======================== -->
+  <section class="hero-section">
+    <div class="hero-nav">
+      <div class="nav-left">
+        <span class="brand-tag">Wello — Health Atelier</span>
+        <nav class="pill-nav">
+          <button class="pill-btn active">Home</button>
+          <a class="pill-btn" href="#features">Features</a>
+          <a class="pill-btn" href="./about.html">About</a>
+          <a class="pill-btn" href="./contact.html">Contact</a>
+        </nav>
+      </div>
+      <button class="reserve-btn-top" data-open-reserve>
+        <span>Reserve now</span>
+        <span class="reserve-arrow"><i data-lucide="arrow-right"></i></span>
+      </button>
+    </div>
+
+    <div class="hero-bento">
+      <!-- LEFT ZONE -->
+      <div class="hero-left">
+        <div>
+          <h1 class="hero-headline anim-fade-up">
+            Live well,
+            <img src="assets/lifestyle-wrist.png" alt="" class="headline-pill" />
+            track every
+            <img src="assets/lifestyle-morning.png" alt="" class="headline-pill" />
+            beat.
+          </h1>
+          <p class="hero-sub anim-fade" style="--delay:.3s">
+            The first truly invisible wellness tracker. No distractions, just clinical-grade data living quietly on your wrist. Screenless. Seamless.
+          </p>
+          <div class="anim-fade" style="--delay:.4s">
+            <button class="discover-btn">
+              Discover more
+              <span class="discover-arrow"><i data-lucide="chevron-right"></i></span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-stats anim-fade-up" style="--delay:.6s">
+          <div class="stat-card">
+            <span class="stat-icon"><i data-lucide="droplets"></i></span>
+            <div>
+              <span class="stat-value">98%</span>
+              <span class="stat-label">SpO2 Avg</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <span class="stat-icon" style="color:#e11d48"><i data-lucide="heart"></i></span>
+            <div>
+              <span class="stat-value">72<span class="stat-unit">bpm</span></span>
+              <span class="stat-label">Resting HR</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <span class="stat-icon" style="color:#6366f1"><i data-lucide="moon"></i></span>
+            <div>
+              <span class="stat-value">1h 42m</span>
+              <span class="stat-label">Deep Sleep</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT ZONE: BENTO -->
+      <div class="hero-right">
+        <div class="bento-strip anim-fade-x">
+          <div class="strip-cell strip-cell-feature">
+            <img src="assets/features-overview.png" alt="" />
+          </div>
+          <div class="strip-cell">
+            <img src="assets/lifestyle-wrist.png" alt="Pulse" />
+            <div class="strip-overlay"></div>
+            <span class="strip-label">Pulse</span>
+            <span class="strip-dot" style="background:#f43f5e"></span>
+          </div>
+          <div class="strip-cell">
+            <img src="assets/lifestyle-sleep.png" alt="Rest" />
+            <div class="strip-overlay"></div>
+            <span class="strip-label">Rest</span>
+            <span class="strip-dot" style="background:#818cf8"></span>
+          </div>
+          <div class="strip-cell">
+            <img src="assets/lifestyle-yoga.png" alt="Cycle" />
+            <div class="strip-overlay"></div>
+            <span class="strip-label">Cycle</span>
+            <span class="strip-dot" style="background:#34d399"></span>
+          </div>
+        </div>
+
+        <div class="bento-main anim-scale" style="--delay:.4s">
+          <img src="assets/band-hero.png" alt="Wello Health Band" />
+          <div class="float-chip chip-hr">
+            <span class="chip-dot pulse" style="background:#f43f5e"></span>
+            <span>Heart Rate 72 bpm</span>
+          </div>
+          <div class="float-chip chip-rem">
+            <span class="chip-dot" style="background:#6366f1"></span>
+            <span>REM Sleep Active</span>
+          </div>
+          <div class="float-chip chip-hrv">
+            <span class="chip-dot" style="background:#10b981"></span>
+            <span>HRV 64 ms</span>
+          </div>
+        </div>
+
+        <div class="bento-progress anim-fade-up" style="--delay:.5s">
+          <div class="progress-content">
+            <div class="progress-row">
+              <span class="progress-label">First Edition / Reservations open</span>
+              <span class="progress-count"><span id="reserved-count">18</span> of 50 reserved</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" id="progress-fill" style="width:36%"></div></div>
+          </div>
+          <div class="progress-orb"><span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mobile sticky reserve bar -->
+  <div class="mobile-reserve-bar">
+    <button data-open-reserve>
+      <span>Reserve now</span>
+      <i data-lucide="arrow-right"></i>
+    </button>
+  </div>
+
+  <!-- ======================== 2. WHAT IT TRACKS ======================== -->
+  <section class="section-pad" id="features">
+    <div class="container">
+      <div class="anim-on-scroll text-center mb-xl">
+        <h2 class="section-title">Clinical Precision. <br />Invisible Form.</h2>
+        <p class="section-sub">
+          Beneath the minimal woven nylon exterior lies a dense array of medical-grade sensors tracking your body's most vital signals 24/7.
+        </p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card anim-on-scroll">
+          <div class="feature-ic"><i data-lucide="heart"></i></div>
+          <h3>Heart Rate</h3>
+          <p>Continuous 24/7 optical heart rate monitoring using advanced multi-wavelength PPG. It captures every beat to establish your precise baseline and alerts you to meaningful deviations. Healthy resting rates typically fall between 50-80 bpm.</p>
+        </div>
+        <div class="feature-card anim-on-scroll">
+          <div class="feature-ic"><i data-lucide="activity"></i></div>
+          <h3>Heart Rate Variability</h3>
+          <p>HRV is the gold standard metric for autonomic nervous system balance. Wello calculates your HRV automatically during deep sleep to provide an actionable daily recovery score. Higher ms values indicate better recovery.</p>
+        </div>
+        <div class="feature-card anim-on-scroll">
+          <div class="feature-ic"><i data-lucide="droplet"></i></div>
+          <h3>SpO2 (Blood Oxygen)</h3>
+          <p>Blood oxygen saturation measured continuously via red and infrared LEDs. Healthy range: 95-100%. Drops below 90% are clinically meaningful and are flagged in your weekly respiratory report.</p>
+        </div>
+        <div class="feature-card anim-on-scroll">
+          <div class="feature-ic"><i data-lucide="moon"></i></div>
+          <h3>Sleep Stages</h3>
+          <p>Comprehensive analysis of your night divided into Awake, Light, Deep, and REM stages. Deep sleep (physical recovery) and REM (cognitive recovery) are tracked with 87% concordance to clinical polysomnography.</p>
+        </div>
+        <div class="feature-card anim-on-scroll">
+          <div class="feature-ic"><i data-lucide="thermometer"></i></div>
+          <h3>Skin Temperature</h3>
+          <p>A highly sensitive thermistor tracks minute nightly variations in your baseline skin temperature. This is crucial for detecting early signs of illness and predicting ovulation windows accurately.</p>
+        </div>
+        <div class="feature-card anim-on-scroll">
+          <div class="feature-ic"><i data-lucide="brain"></i></div>
+          <h3>Stress Monitoring</h3>
+          <p>By combining daytime HRV, heart rate trends, and activity levels, Wello models your physiological stress. It identifies high-load periods and suggests optimal times for focus and recovery.</p>
+        </div>
+        <div class="feature-card anim-on-scroll">
+          <div class="feature-ic"><i data-lucide="shield"></i></div>
+          <h3>Women's Wellness</h3>
+          <p>Advanced algorithmic tracking of the menstrual cycle using continuous temperature data. Predicts ovulation windows, tracks luteal phase variations, and identifies PMS patterns with clinical precision.</p>
+        </div>
+        <div class="feature-card anim-on-scroll">
+          <div class="feature-ic"><i data-lucide="waves"></i></div>
+          <h3>Blood Pressure Trends</h3>
+          <p>Utilizing pulse transit time (PTT) derived from the optical sensors, Wello monitors variations in your blood pressure trends over time, providing a holistic view of your cardiovascular load.</p>
+        </div>
+        <div class="feature-card anim-on-scroll">
+          <div class="feature-ic"><i data-lucide="battery"></i></div>
+          <h3>Energy Optimization</h3>
+          <p>Synthesizes sleep, HRV, and previous day's activity into a single Readiness Score. Know exactly when to push your limits and when your body requires active rest.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== 3. SENSOR STACK ======================== -->
+  <section class="section-pad sensor-section">
+    <div class="container-narrow">
+      <h2 class="section-title text-center anim-on-scroll mb-xl">The Sensor Stack</h2>
+      <div class="sensor-list">
+        <div class="anim-on-scroll">
+          <h3 class="sensor-title">Optical PPG Sensor</h3>
+          <p class="sensor-text">Dual green, red, and infrared LEDs penetrate the skin to measure volumetric changes in blood flow. This captures continuous heart rate and SpO2 with remarkable accuracy across all skin tones.</p>
+        </div>
+        <div class="anim-on-scroll">
+          <h3 class="sensor-title">3-Axis Accelerometer & Gyroscope</h3>
+          <p class="sensor-text">Captures micromovements at 50Hz. This distinguishes between restless tossing and deep restorative sleep, while also accurately classifying steps, running mechanics, and sports activities.</p>
+        </div>
+        <div class="anim-on-scroll">
+          <h3 class="sensor-title">NTC Thermistor</h3>
+          <p class="sensor-text">A highly sensitive Negative Temperature Coefficient sensor detects changes in skin temperature down to 0.1°C, providing the data backbone for illness detection and cycle tracking.</p>
+        </div>
+        <div class="anim-on-scroll">
+          <h3 class="sensor-title">Bioimpedance Array (BIA)</h3>
+          <p class="sensor-text">Measures the resistance of body tissues to micro-currents. This enhances the accuracy of stress readings and cardiovascular load metrics.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== 4. CLINICAL VALIDATION ======================== -->
+  <section class="section-pad">
+    <div class="container-mid">
+      <div class="anim-on-scroll text-center mb-xl">
+        <h2 class="section-title">Clinical Validation</h2>
+        <p class="section-sub">
+          We benchmark Wello against the gold standards of medical diagnostic equipment to ensure the data you rely on is statistically significant.
+        </p>
+      </div>
+      <div class="table-wrap anim-on-scroll">
+        <table class="clinical-table">
+          <thead>
+            <tr>
+              <th>Metric</th>
+              <th>Wello Accuracy</th>
+              <th>Benchmark Method</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Resting Heart Rate</strong></td><td class="hl">±1.5 bpm</td><td class="muted">12-Lead Clinical ECG</td></tr>
+            <tr><td><strong>Heart Rate Variability</strong></td><td class="hl">96% concordance</td><td class="muted">Holter Monitor</td></tr>
+            <tr><td><strong>SpO2 (Blood Oxygen)</strong></td><td class="hl">±2.0%</td><td class="muted">Medical Pulse Oximeter</td></tr>
+            <tr><td><strong>Sleep Staging</strong></td><td class="hl">87% accuracy</td><td class="muted">Polysomnography (PSG)</td></tr>
+            <tr><td><strong>Skin Temperature</strong></td><td class="hl">±0.1°C</td><td class="muted">Clinical Thermistor</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== 5. DAILY RITUAL ======================== -->
+  <section class="section-pad ritual-section">
+    <div class="container">
+      <div class="anim-on-scroll text-center mb-xl" style="max-width:640px;margin-inline:auto;">
+        <span class="eyebrow">In Practice</span>
+        <h2 class="section-title">A Day with Wello</h2>
+        <p class="section-sub">
+          Twenty-four hours of quiet observation. No buzzing reminders, no glowing screens — just an instrument that listens to the body and reports back when you ask.
+        </p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item anim-on-scroll">
+          <span class="time">07:00 AM</span>
+          <div class="dot"></div>
+          <div class="line"></div>
+          <div class="t-body">
+            <h3>Morning Readiness</h3>
+            <p>Wake up to your recovery score. Wello analyzed your overnight HRV and deep sleep to tell you if today is for high-intensity training or active rest.</p>
+          </div>
+        </div>
+        <div class="timeline-item anim-on-scroll">
+          <span class="time">11:30 AM</span>
+          <div class="dot"></div>
+          <div class="line"></div>
+          <div class="t-body">
+            <h3>Focus & Stress</h3>
+            <p>Continuous physiological tracking detects rising stress levels. A subtle insight in your app suggests a 5-minute breathing window to reset your autonomic nervous system.</p>
+          </div>
+        </div>
+        <div class="timeline-item anim-on-scroll">
+          <span class="time">05:00 PM</span>
+          <div class="dot"></div>
+          <div class="line"></div>
+          <div class="t-body">
+            <h3>Activity Logging</h3>
+            <p>Whether it's a run, a lift, or a walk, Wello auto-detects sustained movement and categorizes your cardiovascular load, updating your daily energy expenditure.</p>
+          </div>
+        </div>
+        <div class="timeline-item anim-on-scroll">
+          <span class="time">10:30 PM</span>
+          <div class="dot"></div>
+          <div class="t-body">
+            <h3>Wind-down Baseline</h3>
+            <p>As your heart rate drops and skin temperature shifts, Wello logs the exact moment your body transitions into restorative rest, setting the stage for tomorrow's recovery.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== 6. COMPANION APP ======================== -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="app-grid">
+        <div class="anim-on-scroll" style="max-width:520px;">
+          <span class="eyebrow">Companion App</span>
+          <h2 class="section-title" style="margin-bottom:2rem">Data that speaks,<br />not screams.</h2>
+          <p class="muted-text">A screen on your wrist means constant interruptions. Wello exists to remove the noise of notifications while capturing higher-fidelity data than standard smartwatches.</p>
+          <p class="muted-text">Your data lives in our beautifully designed app (iOS 16+ / Android 10+). Open it when you want insights. Leave it closed when you want to live.</p>
+          <ul class="app-features">
+            <li><span class="bullet"><i data-lucide="chevron-right"></i></span> Detailed Weekly Summaries</li>
+            <li><span class="bullet"><i data-lucide="chevron-right"></i></span> Long-term Physiological Trends</li>
+            <li><span class="bullet"><i data-lucide="chevron-right"></i></span> Apple Health & Google Fit Sync</li>
+          </ul>
+        </div>
+        <div class="dashboard anim-on-scroll">
+          <div class="dash-glow"></div>
+          <div class="dash-head">
+            <div>
+              <h3 style="font-family:var(--serif);font-size:1.5rem;margin:0;">Today's Readiness</h3>
+              <p class="muted-text-sm" style="margin:4px 0 0;">Based on your overnight recovery</p>
+            </div>
+            <div class="readiness-ring"><span>84</span></div>
+          </div>
+          <div class="dash-cards">
+            <div class="dash-card">
+              <div class="dash-card-head">
+                <div>
+                  <p class="micro-label">Heart Rate</p>
+                  <p class="dash-stat">72 <span>bpm</span></p>
+                </div>
+                <span class="dash-tag">Resting 54 bpm</span>
+              </div>
+              <svg class="hr-chart" viewBox="0 0 400 120" preserveAspectRatio="none">
+                <defs>
+                  <linearGradient id="hrGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="hsl(37,25%,68%)" stop-opacity=".4" />
+                    <stop offset="100%" stop-color="hsl(37,25%,68%)" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <path d="M0,80 L36,90 L72,100 L109,95 L145,70 L182,30 L218,45 L255,35 L291,55 L328,5 L364,40 L400,70 L400,120 L0,120 Z" fill="url(#hrGrad)" />
+                <path d="M0,80 L36,90 L72,100 L109,95 L145,70 L182,30 L218,45 L255,35 L291,55 L328,5 L364,40 L400,70" fill="none" stroke="hsl(37,25%,68%)" stroke-width="2" />
+              </svg>
+            </div>
+            <div class="dash-card">
+              <div class="dash-card-head">
+                <div>
+                  <p class="micro-label">Sleep</p>
+                  <p class="dash-stat">7h 42m</p>
+                </div>
+                <span class="dash-tag">Optimal</span>
+              </div>
+              <div class="sleep-bars">
+                <div class="bar-col"><div class="bar light" style="height:60%"></div><div class="bar rem" style="height:25%"></div><div class="bar deep" style="height:22%"></div><span>Mon</span></div>
+                <div class="bar-col"><div class="bar light" style="height:57%"></div><div class="bar rem" style="height:22%"></div><div class="bar deep" style="height:26%"></div><span>Tue</span></div>
+                <div class="bar-col"><div class="bar light" style="height:64%"></div><div class="bar rem" style="height:28%"></div><div class="bar deep" style="height:18%"></div><span>Wed</span></div>
+                <div class="bar-col"><div class="bar light" style="height:54%"></div><div class="bar rem" style="height:23%"></div><div class="bar deep" style="height:28%"></div><span>Thu</span></div>
+                <div class="bar-col"><div class="bar light" style="height:58%"></div><div class="bar rem" style="height:27%"></div><div class="bar deep" style="height:24%"></div><span>Fri</span></div>
+                <div class="bar-col"><div class="bar light" style="height:63%"></div><div class="bar rem" style="height:30%"></div><div class="bar deep" style="height:31%"></div><span>Sat</span></div>
+                <div class="bar-col"><div class="bar light" style="height:59%"></div><div class="bar rem" style="height:24%"></div><div class="bar deep" style="height:27%"></div><span>Sun</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="micro-stats">
+            <div><p class="micro-label">HRV</p><p class="micro-val">64 ms</p><p class="micro-status">Optimal</p></div>
+            <div><p class="micro-label">SpO2</p><p class="micro-val">98%</p><p class="micro-status">Normal</p></div>
+            <div><p class="micro-label">Skin Temp</p><p class="micro-val">+0.2°</p><p class="micro-status">Baseline</p></div>
+            <div><p class="micro-label">Stress</p><p class="micro-val">Low</p><p class="micro-status">Relaxed</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== 7. PERSONAS ======================== -->
+  <section class="section-pad personas-section">
+    <div class="container">
+      <div class="persona anim-on-scroll">
+        <span class="eyebrow" style="color:hsl(37,35%,55%)">For Her</span>
+        <h3>Women's Wellness</h3>
+        <p>Go beyond basic calendar tracking. Wello uses continuous nightly skin temperature variations to predict ovulation, track luteal phase changes, and identify PMS patterns with physiological data, offering crucial insights into perimenopause indicators.</p>
+      </div>
+      <div class="persona anim-on-scroll">
+        <span class="eyebrow" style="color:#10b981">For Athletes</span>
+        <h3>Performance & Load</h3>
+        <p>Monitor VO2 max estimates, cardiovascular strain, and precise recovery scores based on HRV. Multi-sport modes accurately track running, cycling, swimming, and HIIT, ensuring your training load aligns perfectly with your body's readiness.</p>
+      </div>
+      <div class="persona anim-on-scroll">
+        <span class="eyebrow" style="color:#6366f1">For Executives</span>
+        <h3>Rest & Optimization</h3>
+        <p>Manage the silent toll of high-stress environments. Wello identifies physiological stress peaks, quantifies the restorative impact of naps, and utilizes a dedicated jet lag mode to help you reset circadian rhythms during intense travel schedules. Deep sleep tracking ensures you wake up ready to perform.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== 8. HARDWARE ======================== -->
+  <section class="section-pad">
+    <div class="container-narrow text-center anim-on-scroll">
+      <h2 class="section-title">Hardware that disappears.</h2>
+      <div class="hardware-list">
+        <p><strong>Medical-Grade Nylon:</strong> The loop band is woven from hypoallergenic nylon, designed to flex and breathe. It never traps sweat, never irritates, and vanishes from your awareness.</p>
+        <p><strong>316L Surgical Steel:</strong> The clasp and sensor housing are milled from corrosion-resistant steel, ensuring structural integrity in any environment.</p>
+        <p><strong>The Power Protocol:</strong> 10 days of continuous biometric tracking. 20 days on standby. When you do need power, the magnetic USB-C dock restores full capacity in just 90 minutes.</p>
+        <p><strong>5 ATM / IP68:</strong> Fully dust-tight and resistant to continuous submersion. Sweat, rain, shower, or swim.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== 9. PRESS ======================== -->
+  <section class="section-pad press-section">
+    <div class="container">
+      <h2 class="section-title text-center anim-on-scroll mb-xl">The Verdict</h2>
+      <div class="press-grid anim-on-scroll">
+        <div class="quote-card"><p>"Finally, a biohacker's tool that doesn't look like a piece of clinical hardware. It vanishes on the wrist but delivers data that rivals sleep studies."</p><span>— Vogue India</span></div>
+        <div class="quote-card"><p>"The screenless philosophy is exactly what we needed. We are tracking our health to live better, not to stare at another display."</p><span>— GQ India</span></div>
+        <div class="quote-card"><p>"A masterclass in quiet design. Wello proves that the most powerful technology is the kind that refuses to interrupt you."</p><span>— Mint Lounge</span></div>
+        <div class="quote-card"><p>"Medical-grade sensors wrapped in an aesthetic that rivals high-end horology. A definitive shift in the wearables market."</p><span>— Forbes India</span></div>
+        <div class="quote-card span-2"><p style="font-style:italic;font-size:1.25rem;">"Wello has done the impossible: they've made health tracking elegant, invisible, and profoundly accurate. The first 50 units will be fiercely contested."</p><span>— The Ken</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== 10. SPECS ======================== -->
+  <section class="section-pad-sm">
+    <div class="container-tight anim-on-scroll">
+      <div class="specs-block">
+        <h3>Technical Specifications</h3>
+        <div class="specs-grid">
+          <div><span>Dimensions</span><span>Sensor: 38x14x9mm | Band: 22mm</span></div>
+          <div><span>Weight</span><span>28g (including band)</span></div>
+          <div><span>Materials</span><span>Medical Nylon, 316L Steel, Resin</span></div>
+          <div><span>Water Resistance</span><span>IP68 / 5 ATM (50 meters)</span></div>
+          <div><span>Sensors</span><span>PPG, 3-Axis Accel, Gyro, NTC, BIA</span></div>
+          <div><span>Connectivity</span><span>Bluetooth 5.3 Low Energy</span></div>
+          <div><span>Battery</span><span>180mAh Li-Po (10 days use)</span></div>
+          <div><span>Charging</span><span>Magnetic USB-C (90 min to full)</span></div>
+          <div><span>App Support</span><span>iOS 16.0+, Android 10.0+</span></div>
+          <div><span>Data Sync</span><span>Apple Health, Google Fit Connect</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== 11. FOUNDER NOTE ======================== -->
+  <section class="section-pad founder-section" id="about">
+    <div class="container-narrow text-center anim-on-scroll">
+      <span class="eyebrow eyebrow-light">A Note from the Founder</span>
+      <div class="founder-text">
+        <p>Before founding Wello, I spent a decade as a clinical cardiologist and later as a lead biometrics engineer for a major wearables manufacturer in Silicon Valley. I watched the industry optimize for engagement over health. Devices became brighter, louder, and more demanding of our attention.</p>
+        <p>We were building notification machines, not health tools. The anxiety of tracking health was beginning to outweigh the benefits. I realized that to truly monitor the body, the device had to disappear from the mind.</p>
+        <p>Wello was built from the ground up with clinical fidelity and psychological peace in mind. No screens. No haptics buzzing for your attention. Just a quiet, incredibly precise instrument that respects your data and your focus. The inaugural 50 editions represent the purest distillation of that vision.</p>
+        <div class="founder-sign">
+          <span>Abdullah Ali</span>
+          <span class="muted-light">Founder & Chief Medical Officer, Wello</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== 12. FAQ ======================== -->
+  <section class="section-pad faq-section">
+    <div class="container-narrow">
+      <h2 class="section-title text-center anim-on-scroll mb-xl">Specifics & Inquiries</h2>
+      <div class="accordion anim-on-scroll" id="faq">
+        <div class="accordion-item"><button class="accordion-trigger">Is Wello an FDA/CDSCO approved medical device?<span class="chev"><i data-lucide="plus"></i></span></button><div class="accordion-content"><p>Wello is a general wellness device. While we use clinical-grade sensors and algorithms benchmarked against medical equipment, the band is not intended to diagnose, treat, cure, or prevent any disease. Always consult a physician for medical concerns.</p></div></div>
+        <div class="accordion-item"><button class="accordion-trigger">Who should not use Wello?<span class="chev"><i data-lucide="plus"></i></span></button><div class="accordion-content"><p>Individuals with implanted medical devices like pacemakers should consult their doctor before using Wello due to the bioimpedance sensors. While the nylon band is hypoallergenic, those with severe contact dermatitis should monitor for initial sensitivity.</p></div></div>
+        <div class="accordion-item"><button class="accordion-trigger">How does the 50-unit reservation work?<span class="chev"><i data-lucide="plus"></i></span></button><div class="accordion-content"><p>Hardware manufacturing requires significant capital. By securing 50 pre-bookings, we validate our first production run. You pay nothing to reserve. Once all 50 serials are claimed, we will email you a secure link to finalize the ₹19,990 payment.</p></div></div>
+        <div class="accordion-item"><button class="accordion-trigger">What happens if the 50 units don't sell?<span class="chev"><i data-lucide="plus"></i></span></button><div class="accordion-content"><p>If the inaugural launch does not reach 50 reservations within the campaign window, the run is cancelled, and the design is archived. You will not be charged, and no bands will be produced.</p></div></div>
+        <div class="accordion-item"><button class="accordion-trigger">What is the manufacturing timeline?<span class="chev"><i data-lucide="plus"></i></span></button><div class="accordion-content"><p>Once the 50th unit is paid for, production takes exactly 6 weeks. Assembly, calibration, and individual serial etching are done in small batches to ensure precision. We provide weekly email updates during this phase.</p></div></div>
+        <div class="accordion-item"><button class="accordion-trigger">Where do you ship?<span class="chev"><i data-lucide="plus"></i></span></button><div class="accordion-content"><p>The First Edition is currently restricted to shipping addresses within India. All shipments are fully insured and delivered via premium courier services at no additional cost.</p></div></div>
+        <div class="accordion-item"><button class="accordion-trigger">What is the return policy?<span class="chev"><i data-lucide="plus"></i></span></button><div class="accordion-content"><p>Because these are serialized, limited-edition items, we do not accept standard "change of mind" returns. However, if the device arrives defective or fails to operate as specified, we will replace the core sensor module under our 2-year warranty.</p></div></div>
+        <div class="accordion-item"><button class="accordion-trigger">Is the app a paid subscription?<span class="chev"><i data-lucide="plus"></i></span></button><div class="accordion-content"><p>No. The ₹19,990 purchase price includes lifetime access to the Wello app and all future feature updates. We strongly believe your health data belongs to you, not behind a monthly paywall.</p></div></div>
+        <div class="accordion-item"><button class="accordion-trigger">Where is my data stored?<span class="chev"><i data-lucide="plus"></i></span></button><div class="accordion-content"><p>Your raw biometric data is encrypted on the device, transmitted securely via Bluetooth, and stored on HIPAA-compliant cloud servers. We do not sell, share, or monetize your personal health information to third parties. Period.</p></div></div>
+        <div class="accordion-item"><button class="accordion-trigger">Can I buy replacement bands?<span class="chev"><i data-lucide="plus"></i></span></button><div class="accordion-content"><p>Yes. Owners of the First Edition will have access to a private portal to purchase replacement nylon bands in various colors. The sensor module easily detaches from the woven strap.</p></div></div>
+        <div class="accordion-item"><button class="accordion-trigger">What type of charger does it use?<span class="chev"><i data-lucide="plus"></i></span></button><div class="accordion-content"><p>Wello includes a custom magnetic charging cradle that terminates in a standard USB-C plug. It supports fast charging, taking the band from 0 to 100% in 90 minutes.</p></div></div>
+        <div class="accordion-item"><button class="accordion-trigger">Is the band MRI safe?<span class="chev"><i data-lucide="plus"></i></span></button><div class="accordion-content"><p>No. The band contains strong magnets for the charging mechanism and internal circuitry. It must be removed prior to entering any MRI or strong magnetic field environments.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== 13. FOOTER ======================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h2>Wello</h2>
+          <p>Screenless. Seamless. Health. <br />The first edition wellness tracker for the focused mind.</p>
+          <button class="reserve-btn-top" data-open-reserve style="margin-top:.5rem">
+            <span>Secure Edition</span>
+            <span class="reserve-arrow"><i data-lucide="arrow-right"></i></span>
+          </button>
+        </div>
+        <div>
+          <h4>Headquarters</h4>
+          <address>Wello Health Tech<br />14, Innovation Park<br />Bengaluru, KA 560100<br />India</address>
+        </div>
+        <div>
+          <h4><a href="/contact.html">Contact</a></h4>
+          <ul>
+            <li><a href="#">support@wello.health</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Twitter</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Wello Health. All rights reserved.</p>
+        <div>
+          <a href="#">Terms</a>
+          <a href="#">Privacy</a>
+          <a href="#">Medical Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================== RESERVATION MODAL ======================== -->
+  <div class="modal-overlay" id="reserve-modal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" data-close-reserve aria-label="Close"><i data-lucide="x"></i></button>
+
+      <!-- STEP 1 -->
+      <div class="modal-step" data-step="1">
+        <h2 id="modal-title">Select your edition</h2>
+        <p class="modal-desc">50 pieces total in the inaugural batch. Reserved pieces are marked. Choose your preferred serial number for your wellness band.</p>
+        <div class="number-grid" id="number-grid"></div>
+        <div class="modal-foot">
+          <div class="modal-price"><span>Price: </span><strong>₹19,990</strong></div>
+          <button class="btn-primary" id="to-step-2" disabled>Continue</button>
+        </div>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="modal-step" data-step="2" hidden>
+        <h2 id="step2-title">Edition 00/50</h2>
+        <p class="modal-desc">Enter your details to secure this serial number. No payment required until the edition of 50 is fully reserved.</p>
+        <form id="reserve-form" class="reserve-form">
+          <label><span>Full Name</span><input type="text" name="name" required placeholder="John Doe" /></label>
+          <label><span>Email</span><input type="email" name="email" required placeholder="john@example.com" /></label>
+          <label><span>Phone Number</span><input type="tel" name="phone" required placeholder="+91 98765 43210" /></label>
+          <div class="modal-foot">
+            <button type="button" class="btn-link" id="back-to-step-1">Back</button>
+            <button type="submit" class="btn-primary" id="confirm-btn">Confirm Reservation</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="modal-step modal-step-success" data-step="3" hidden>
+        <div class="success-ic"><i data-lucide="check"></i></div>
+        <h2>Edition Secured.</h2>
+        <p class="modal-desc">You have successfully reserved edition <strong id="confirmed-num">00/50</strong>. We will contact you via email when the complete edition is reserved to arrange payment and delivery details.</p>
+        <button class="btn-outline" data-close-reserve>Return to Atelier</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/lucide@0.427.0/dist/umd/lucide.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

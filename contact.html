@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Wello Health Atelier</title>
+  <meta name="description"
+    content="Write to Wello directly. Every message is read by a human in the studio in Bengaluru, usually within a working day." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital,wght@0,400;1,400&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ======================== NAV ======================== -->
+  <section class="hero-section sub-hero">
+    <div class="hero-nav">
+      <div class="nav-left">
+        <span class="brand-tag">Wello — Health Atelier</span>
+        <nav class="pill-nav">
+          <a class="pill-btn" href="index.html">Home</a>
+          <a class="pill-btn" href="features.html">Features</a>
+          <a class="pill-btn" href="about.html">About</a>
+          <a class="pill-btn active" href="contact.html">Contact</a>
+        </nav>
+      </div>
+      <button class="reserve-btn-top" data-open-reserve>
+        <span>Reserve now</span>
+        <span class="reserve-arrow"><i data-lucide="arrow-right"></i></span>
+      </button>
+    </div>
+
+    <div class="page-hero anim-fade-up">
+      <span class="eyebrow">Write to the Studio</span>
+      <h1 class="page-title">
+        A real person
+        <span class="serif-italic">writes back.</span><br />
+        Usually within a day.
+      </h1>
+      <p class="page-sub">
+        We are eleven people in a small workshop in Bengaluru. There is no chatbot, no offshore queue, no ticket system.
+        Email lands directly in the studio inbox and is read by the team that built the band.
+      </p>
+    </div>
+  </section>
+
+  <!-- ======================== CONTACT GRID ======================== -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- LEFT: Form -->
+        <div class="anim-on-scroll">
+          <span class="eyebrow">Send a Message</span>
+          <h2 class="section-title" style="margin:1rem 0 2rem">Tell us what you'd like to know.</h2>
+          <p class="muted-text">
+            Reservations, technical questions, press, or partnerships — it all goes to the same inbox. We aim to reply
+            within one working day, often the same afternoon.
+          </p>
+
+          <form id="contact-form" class="contact-form">
+            <div class="contact-row">
+              <label><span>Full Name</span><input type="text" name="name" required placeholder="Your name" /></label>
+              <label><span>Email</span><input type="email" name="email" required placeholder="you@email.com" /></label>
+            </div>
+            <label class="full"><span>Subject</span>
+              <select name="subject" required>
+                <option value="">Choose a topic…</option>
+                <option>First Edition reservation</option>
+                <option>Technical / sensor question</option>
+                <option>Returns or warranty</option>
+                <option>Press &amp; media</option>
+                <option>Partnerships &amp; clinical research</option>
+                <option>Something else</option>
+              </select>
+            </label>
+            <label class="full"><span>Message</span>
+              <textarea name="message" rows="6" required
+                placeholder="As much or as little as you'd like to share."></textarea>
+            </label>
+            <div class="form-foot">
+              <span class="muted-text-sm" id="form-status">We typically reply within one working day.</span>
+              <button type="submit" class="btn-primary" id="contact-submit">Send Message</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- RIGHT: Channels -->
+        <div class="anim-on-scroll">
+          <div class="channel-card">
+            <span class="channel-ic"><i data-lucide="mail"></i></span>
+            <h3>By Email</h3>
+            <p>The fastest way to reach the studio. Read by a human, usually within a working day.</p>
+            <a href="mailto:support@wello.health" class="channel-link">support@wello.health</a>
+          </div>
+
+          <div class="channel-card">
+            <span class="channel-ic"><i data-lucide="phone"></i></span>
+            <h3>By Phone</h3>
+            <p>For reservation holders and warranty matters. Monday to Friday, 10am – 6pm IST.</p>
+            <a href="tel:+918012345678" class="channel-link">+91 80 1234 5678</a>
+          </div>
+
+          <div class="channel-card">
+            <span class="channel-ic"><i data-lucide="map-pin"></i></span>
+            <h3>The Studio</h3>
+            <p>By appointment only. The workshop is open to reservation holders for collection and fittings.</p>
+            <address class="channel-address">
+              Wello Health Tech<br />
+              14, Innovation Park<br />
+              Bengaluru, KA 560100, India
+            </address>
+          </div>
+
+          <div class="channel-card">
+            <span class="channel-ic"><i data-lucide="newspaper"></i></span>
+            <h3>Press &amp; Media</h3>
+            <p>Press kit, founder photography, and editorial samples available on request.</p>
+            <a href="mailto:press@wello.health" class="channel-link">press@wello.health</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== HOURS / RESPONSE ======================== -->
+  <section class="section-pad ritual-section">
+    <div class="container-mid">
+      <div class="anim-on-scroll text-center mb-xl">
+        <span class="eyebrow">When We Reply</span>
+        <h2 class="section-title">Slow on weekends. Honest about it.</h2>
+        <p class="section-sub">We don't pretend to operate 24/7. The studio observes a five-day week so the team that
+          designs and assembles your band can rest, too.</p>
+      </div>
+
+      <div class="hours-grid">
+        <div class="hours-row anim-on-scroll">
+          <span class="hours-day">Mon — Fri</span>
+          <span class="hours-time">10:00 – 18:00 IST</span>
+          <span class="hours-meta">Replies usually within hours</span>
+        </div>
+        <div class="hours-row anim-on-scroll">
+          <span class="hours-day">Saturday</span>
+          <span class="hours-time">11:00 – 14:00 IST</span>
+          <span class="hours-meta">Reservation queries only</span>
+        </div>
+        <div class="hours-row anim-on-scroll">
+          <span class="hours-day">Sunday</span>
+          <span class="hours-time">Closed</span>
+          <span class="hours-meta">We rest. So should you.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== WHERE WE SHIP ======================== -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="anim-on-scroll text-center mb-xl">
+        <span class="eyebrow">Where We Ship</span>
+        <h2 class="section-title">Three zones. One courier. No surprises.</h2>
+        <p class="section-sub">Every edition ships fully insured by hand-courier in a custom presentation box. Below is
+          the honest delivery promise for the first batch.</p>
+      </div>
+
+      <div class="domain-grid">
+        <article class="domain-card anim-on-scroll">
+          <span class="domain-num">A</span>
+          <span class="eyebrow">Tier-1 Metros</span>
+          <h3>2 working days</h3>
+          <p>Mumbai, Delhi NCR, Bengaluru, Chennai, Hyderabad, Pune, Kolkata. Hand-delivered in person by a Wello
+            courier between 10am and 6pm IST. You sign for the band; the courier waits while you check it.</p>
+        </article>
+        <article class="domain-card anim-on-scroll">
+          <span class="domain-num">B</span>
+          <span class="eyebrow">Rest of India</span>
+          <h3>4 — 6 working days</h3>
+          <p>Anywhere with a serviceable PIN code. Delivered via Blue Dart Premium with insured signature pickup.
+            Tracking notifications by email and WhatsApp. PO Boxes are not eligible.</p>
+        </article>
+        <article class="domain-card anim-on-scroll">
+          <span class="domain-num">C</span>
+          <span class="eyebrow">International</span>
+          <h3>Q3 2026</h3>
+          <p>Reserved for Edition 02. We are completing CE and FCC certification through 2026. Reservation holders
+            outside India will be moved to the front of the second-batch waiting list.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== VISIT THE STUDIO ======================== -->
+  <section class="section-pad ritual-section">
+    <div class="container-mid">
+      <div class="anim-on-scroll text-center mb-xl">
+        <span class="eyebrow">By Appointment</span>
+        <h2 class="section-title">Come to the workshop.</h2>
+        <p class="section-sub">Reservation holders are welcome to collect their edition in person — and most do. A
+          studio visit takes about forty minutes and includes a fitting, a sensor calibration to your wrist, and a quiet
+          coffee from the roaster downstairs.</p>
+      </div>
+
+      <div class="hours-grid">
+        <div class="hours-row anim-on-scroll">
+          <span class="hours-day">Tue — Fri</span>
+          <span class="hours-time">11:00 / 14:00 / 16:30</span>
+          <span class="hours-meta">Three appointment slots, one visitor each</span>
+        </div>
+        <div class="hours-row anim-on-scroll">
+          <span class="hours-day">Saturday</span>
+          <span class="hours-time">11:00 / 13:00</span>
+          <span class="hours-meta">Reservation collection only</span>
+        </div>
+        <div class="hours-row anim-on-scroll">
+          <span class="hours-day">Press visits</span>
+          <span class="hours-time">By arrangement</span>
+          <span class="hours-meta">Photography permitted in the workshop</span>
+        </div>
+        <div class="hours-row anim-on-scroll">
+          <span class="hours-day">Address</span>
+          <span class="hours-time">14, Innovation Park</span>
+          <span class="hours-meta">HSR Layout, Bengaluru — above Subko Coffee</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h2>Wello</h2>
+          <p>Screenless. Seamless. Health. <br />The first edition wellness tracker for the focused mind.</p>
+          <button class="reserve-btn-top" data-open-reserve style="margin-top:.5rem">
+            <span>Secure Edition</span>
+            <span class="reserve-arrow"><i data-lucide="arrow-right"></i></span>
+          </button>
+        </div>
+        <div>
+          <h4>Headquarters</h4>
+          <address>Wello Health Tech<br />14, Innovation Park<br />Bengaluru, KA 560100<br />India</address>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:support@wello.health">support@wello.health</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Twitter</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Wello Health. All rights reserved.</p>
+        <div>
+          <a href="#">Terms</a>
+          <a href="#">Privacy</a>
+          <a href="#">Medical Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-reserve-bar">
+    <button data-open-reserve>
+      <span>Reserve now</span>
+      <i data-lucide="arrow-right"></i>
+    </button>
+  </div>
+
+  <!-- RESERVATION MODAL -->
+  <div class="modal-overlay" id="reserve-modal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" data-close-reserve aria-label="Close"><i data-lucide="x"></i></button>
+      <div class="modal-step" data-step="1">
+        <h2 id="modal-title">Select your edition</h2>
+        <p class="modal-desc">50 pieces total in the inaugural batch. Reserved pieces are marked. Choose your preferred
+          serial number for your wellness band.</p>
+        <div class="number-grid" id="number-grid"></div>
+        <div class="modal-foot">
+          <div class="modal-price"><span>Price: </span><strong>₹19,990</strong></div>
+          <button class="btn-primary" id="to-step-2" disabled>Continue</button>
+        </div>
+      </div>
+      <div class="modal-step" data-step="2" hidden>
+        <h2 id="step2-title">Edition 00/50</h2>
+        <p class="modal-desc">Enter your details to secure this serial number. No payment required until the edition of
+          50 is fully reserved.</p>
+        <form id="reserve-form" class="reserve-form">
+          <label><span>Full Name</span><input type="text" name="name" required placeholder="John Doe" /></label>
+          <label><span>Email</span><input type="email" name="email" required placeholder="john@example.com" /></label>
+          <label><span>Phone Number</span><input type="tel" name="phone" required
+              placeholder="+91 98765 43210" /></label>
+          <div class="modal-foot">
+            <button type="button" class="btn-link" id="back-to-step-1">Back</button>
+            <button type="submit" class="btn-primary" id="confirm-btn">Confirm Reservation</button>
+          </div>
+        </form>
+      </div>
+      <div class="modal-step modal-step-success" data-step="3" hidden>
+        <div class="success-ic"><i data-lucide="check"></i></div>
+        <h2>Edition Secured.</h2>
+        <p class="modal-desc">You have successfully reserved edition <strong id="confirmed-num">00/50</strong>. We will
+          contact you via email when the complete edition is reserved to arrange payment and delivery details.</p>
+        <button class="btn-outline" data-close-reserve>Return to Atelier</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/lucide@0.427.0/dist/umd/lucide.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
